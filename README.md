@@ -3,7 +3,7 @@
 
 Financial Engineer and Data Scientist specializing in transforming financial and operational data into actionable business decisions using data scientist and financial tools. Focused on financial risk modeling, variance and forecasting analysis, reporting automation, machine learning operations.
 
-📫 **Contact:** [LinkedIn]([https://www.linkedin.com/in/jayperaltaborjas/](https://www.linkedin.com/in/jayperaltaborjas/) | [Email](mailto:jmw.peralta@gmail.com)
+📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/jayperaltaborjas/) | [Email](mailto:jmw.peralta@gmail.com)
 
 ---
 
